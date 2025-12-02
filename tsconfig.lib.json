@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "declaration": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": false,
+    "noEmit": false
+  },
+  "include": [
+    "src/index.ts",
+    "src/context/**/*",
+    "src/components/**/*",
+    "src/hooks/**/*"
+  ],
+  "exclude": [
+    "src/App.tsx",
+    "src/App.css",
+    "src/main.tsx",
+    "src/index.css"
+  ]
+}
