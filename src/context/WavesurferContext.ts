@@ -1,9 +1,11 @@
 import { createContext } from 'react';
 import type WaveSurfer from 'wavesurfer.js';
 import type { RegionParams } from 'wavesurfer.js/dist/plugins/regions';
+import type RegionsPlugin from 'wavesurfer.js/dist/plugins/regions';
 
 export interface WavesurferContextValue {
   wavesurfer: WaveSurfer | null;
+  regionsPlugin: RegionsPlugin | null;
   isPlaying: boolean;
   currentTime: number;
   duration: number;

@@ -172,6 +172,7 @@ export const WavesurferProvider: React.FC<WavesurferProviderProps> = ({
 
 	const contextValue = {
 		wavesurfer: wavesurferRef.current,
+		regionsPlugin: regionsPluginRef.current,
 		isPlaying,
 		currentTime,
 		duration,
