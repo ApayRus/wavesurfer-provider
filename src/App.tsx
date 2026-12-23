@@ -76,6 +76,7 @@ function App() {
 				mediaContainerId='video-player'
 				mediaUrl='/10.mp4'
 				dragSelection={true}
+				regionDeleteButton={true}
 			>
 				<div className='video-section'>
 					<video

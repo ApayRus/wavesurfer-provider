@@ -1,6 +1,14 @@
-export { WavesurferProvider } from './components/WavesurferProvider';
-export { useWavesurfer } from './hooks/useWavesurfer';
-export { WavesurferContext } from './context/WavesurferContext';
-export type { WavesurferContextValue } from './context/WavesurferContext';
-export type { WavesurferProviderProps } from './components/WavesurferProvider';
-export { TranscriptEditor } from './components/TranscriptEditor';
+export { WavesurferProvider } from './components/WavesurferProvider.js';
+export { useWavesurfer } from './hooks/useWavesurfer.js';
+export { WavesurferContext } from './context/WavesurferContext.js';
+export type {
+  WavesurferContextValue,
+  WavesurferMode,
+  WaveSurferMarker,
+  WaveSurferMarkerParams,
+} from './context/WavesurferContext.js';
+export type {
+  WavesurferProviderProps,
+  MarkerDefaults,
+} from './components/WavesurferProvider.js';
+export { TranscriptEditor } from './components/TranscriptEditor.js';

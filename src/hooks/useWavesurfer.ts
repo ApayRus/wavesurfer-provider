@@ -1,5 +1,5 @@
 import { useContext } from 'react';
-import { WavesurferContext } from '../context/WavesurferContext';
+import { WavesurferContext } from '../context/WavesurferContext.js';
 
 export const useWavesurfer = () => {
   const context = useContext(WavesurferContext);
